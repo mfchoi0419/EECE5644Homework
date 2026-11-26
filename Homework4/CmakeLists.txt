@@ -1,0 +1,25 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(Homework4 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(q1
+    src/main.cpp
+    src/dataset.cpp
+    src/cross_validation.cpp
+    src/svm.cpp 
+    src/svm_optimizer.cpp
+    src/visualization.cpp
+    src/mlp.cpp 
+)
+
+target_include_directories(q1 PRIVATE include)
+
+target_compile_options(q1 PRIVATE
+    -Wall
+    -Wextra
+    -O2 
+)

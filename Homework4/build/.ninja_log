@@ -1,0 +1,15 @@
+# ninja log v7
+26	593	8173570092347126	CMakeFiles/q1.dir/src/dataset.cpp.obj	5691eba671a1d5e5
+5	738	8173617298846270	CMakeFiles/q1.dir/src/main.cpp.obj	6f3e9eb3d51e92d6
+530	689	8173617577253159	q1.exe	b6b0c7ba62ac2e2b
+24	271	8173636642163256	build.ninja	e6fdf5e820c461ba
+24	271	8173636642118084	C:/Users/mfc41/Downloads/EECE5644Homework-main/EECE5644Homework-main/Homework4/build/cmake_install.cmake	e6fdf5e820c461ba
+34	599	8173570092455489	CMakeFiles/q1.dir/src/cross_validation.cpp.obj	4ffb74c4fc6b5010
+28	697	8173588760466762	CMakeFiles/q1.dir/src/svm.cpp.obj	41621b7451d08aad
+21	616	8173601502437087	CMakeFiles/q1.dir/src/svm_optimizer.cpp.obj	f72491ac90e803ae
+20	529	8173617572131366	CMakeFiles/q1.dir/src/visualization.cpp.obj	934dbefbd63e7de
+24	280	8173636642163256	build.ninja	e6fdf5e820c461ba
+24	280	8173636642163256	C:/Users/mfc41/Downloads/EECE5644Homework-main/EECE5644Homework-main/Homework4/build/cmake_install.cmake	e6fdf5e820c461ba
+27	637	8173636643070825	CMakeFiles/q1.dir/src/mlp.cpp.obj	cb43e43c01e110cd
+20	741	8173636642983726	CMakeFiles/q1.dir/src/main.cpp.obj	6f3e9eb3d51e92d6
+741	898	8173636650200201	q1.exe	2751c9cf6e4547f3
