@@ -1,0 +1,520 @@
+=== Training Dataset ===
+Total samples: 1000
+Class -1: 486
+Class +1: 514
+
+=== Testing Dataset ===
+Total samples: 10000
+Class -1: 4937
+Class +1: 5063
+
+Dataset generation completed.
+
+=== Cross-Validation Folds ===
+Fold 1 | Training: 900 | Validation: 100
+Fold 2 | Training: 900 | Validation: 100
+Fold 3 | Training: 900 | Validation: 100
+Fold 4 | Training: 900 | Validation: 100
+Fold 5 | Training: 900 | Validation: 100
+Fold 6 | Training: 900 | Validation: 100
+Fold 7 | Training: 900 | Validation: 100
+Fold 8 | Training: 900 | Validation: 100
+Fold 9 | Training: 900 | Validation: 100
+Fold 10 | Training: 900 | Validation: 100
+
+=== SVM Hyperparameter Optimization ===
+
+Evaluating C = 0.01, Width = 0.1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 48.6%
+Average Validation Error: 48.6%
+
+Evaluating C = 0.01, Width = 0.5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 48.6%
+Average Validation Error: 48.6%
+
+Evaluating C = 0.01, Width = 1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 45.9444%
+Average Validation Error: 46.4%
+
+Evaluating C = 0.01, Width = 2
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 19.9778%
+Average Validation Error: 19.9%
+
+Evaluating C = 0.01, Width = 5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 48.6%
+Average Validation Error: 48.6%
+
+Evaluating C = 0.1, Width = 0.1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 48.6%
+Average Validation Error: 48.6%
+
+Evaluating C = 0.1, Width = 0.5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.5%
+Average Validation Error: 17.8%
+
+Evaluating C = 0.1, Width = 1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.3889%
+Average Validation Error: 17.9%
+
+Evaluating C = 0.1, Width = 2
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.7889%
+Average Validation Error: 17.3%
+
+Evaluating C = 0.1, Width = 5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 17.1333%
+Average Validation Error: 17.2%
+
+Evaluating C = 1, Width = 0.1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 2.25556%
+Average Validation Error: 25.3%
+
+Evaluating C = 1, Width = 0.5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 14.1111%
+Average Validation Error: 18%
+
+Evaluating C = 1, Width = 1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 15.9556%
+Average Validation Error: 17.8%
+
+Evaluating C = 1, Width = 2
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.4667%
+Average Validation Error: 17.5%
+
+Evaluating C = 1, Width = 5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.9111%
+Average Validation Error: 17.5%
+
+Evaluating C = 10, Width = 0.1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 0.533333%
+Average Validation Error: 25.5%
+
+Evaluating C = 10, Width = 0.5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 11.5111%
+Average Validation Error: 19%
+
+Evaluating C = 10, Width = 1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 15.2667%
+Average Validation Error: 18.9%
+
+Evaluating C = 10, Width = 2
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.2667%
+Average Validation Error: 17.8%
+
+Evaluating C = 10, Width = 5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.7222%
+Average Validation Error: 17.2%
+
+Evaluating C = 100, Width = 0.1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 0.177778%
+Average Validation Error: 25.6%
+
+Evaluating C = 100, Width = 0.5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 8.02222%
+Average Validation Error: 21.1%
+
+Evaluating C = 100, Width = 1
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 14.5444%
+Average Validation Error: 18.8%
+
+Evaluating C = 100, Width = 2
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 15.8889%
+Average Validation Error: 17.9%
+
+Evaluating C = 100, Width = 5
+Fold 1 completed.
+Fold 2 completed.
+Fold 3 completed.
+Fold 4 completed.
+Fold 5 completed.
+Fold 6 completed.
+Fold 7 completed.
+Fold 8 completed.
+Fold 9 completed.
+Fold 10 completed.
+Average Training Error: 16.5%
+Average Validation Error: 17.4%
+
+=== Optimal SVM Configuration ===
+Optimal C: 0.1
+Optimal Kernel Width: 5
+Average Training Error: 17.1333%
+Average Validation Error: 17.2%
+
+=== Final SVM Training ===
+Training Samples: 1000
+Testing Samples: 10000
+Final Training Error: 17%
+Final Testing Error: 17.03%
+Final Testing Accuracy: 82.97%
+
+=== Exporting SVM Results ===
+SVM results exported successfully.
+
+=== MLP Hyperparameter Optimization ===
+
+Evaluating Hidden Neurons = 1
+Fold 1 | Training Error: 26.2222% | Validation Error: 32%
+Fold 2 | Training Error: 26.5556% | Validation Error: 31%
+Fold 3 | Training Error: 26.8889% | Validation Error: 29%
+Fold 4 | Training Error: 27.5556% | Validation Error: 25%
+Fold 5 | Training Error: 26.7778% | Validation Error: 26%
+Fold 6 | Training Error: 27.5556% | Validation Error: 22%
+Fold 7 | Training Error: 26.3333% | Validation Error: 27%
+Fold 8 | Training Error: 27.1111% | Validation Error: 29%
+Fold 9 | Training Error: 28.4444% | Validation Error: 25%
+Fold 10 | Training Error: 27.1111% | Validation Error: 34%
+Average Training Error: 27.0556%
+Average Validation Error: 28%
+
+Evaluating Hidden Neurons = 2
+Fold 1 | Training Error: 26.6667% | Validation Error: 32%
+Fold 2 | Training Error: 27.1111% | Validation Error: 30%
+Fold 3 | Training Error: 27.6667% | Validation Error: 25%
+Fold 4 | Training Error: 28.7778% | Validation Error: 24%
+Fold 5 | Training Error: 28.2222% | Validation Error: 25%
+Fold 6 | Training Error: 28.5556% | Validation Error: 24%
+Fold 7 | Training Error: 27.5556% | Validation Error: 27%
+Fold 8 | Training Error: 27.5556% | Validation Error: 30%
+Fold 9 | Training Error: 28.1111% | Validation Error: 24%
+Fold 10 | Training Error: 27.1111% | Validation Error: 34%
+Average Training Error: 27.7333%
+Average Validation Error: 27.5%
+
+Evaluating Hidden Neurons = 4
+Fold 1 | Training Error: 16.4444% | Validation Error: 25%
+Fold 2 | Training Error: 16.6667% | Validation Error: 19%
+Fold 3 | Training Error: 17% | Validation Error: 17%
+Fold 4 | Training Error: 17.7778% | Validation Error: 15%
+Fold 5 | Training Error: 17.6667% | Validation Error: 11%
+Fold 6 | Training Error: 17.3333% | Validation Error: 14%
+Fold 7 | Training Error: 17.1111% | Validation Error: 15%
+Fold 8 | Training Error: 17.3333% | Validation Error: 18%
+Fold 9 | Training Error: 16.5556% | Validation Error: 19%
+Fold 10 | Training Error: 16.7778% | Validation Error: 15%
+Average Training Error: 17.0667%
+Average Validation Error: 16.8%
+
+Evaluating Hidden Neurons = 8
+Fold 1 | Training Error: 16.4444% | Validation Error: 26%
+Fold 2 | Training Error: 16.8889% | Validation Error: 18%
+Fold 3 | Training Error: 17.1111% | Validation Error: 17%
+Fold 4 | Training Error: 17.7778% | Validation Error: 15%
+Fold 5 | Training Error: 18.3333% | Validation Error: 11%
+Fold 6 | Training Error: 17.3333% | Validation Error: 17%
+Fold 7 | Training Error: 17.3333% | Validation Error: 14%
+Fold 8 | Training Error: 16.8889% | Validation Error: 17%
+Fold 9 | Training Error: 16.3333% | Validation Error: 20%
+Fold 10 | Training Error: 17.4444% | Validation Error: 16%
+Average Training Error: 17.1889%
+Average Validation Error: 17.1%
+
+Evaluating Hidden Neurons = 16
+Fold 1 | Training Error: 16.3333% | Validation Error: 25%
+Fold 2 | Training Error: 16.7778% | Validation Error: 19%
+Fold 3 | Training Error: 17.1111% | Validation Error: 16%
+Fold 4 | Training Error: 17.8889% | Validation Error: 15%
+Fold 5 | Training Error: 17.7778% | Validation Error: 11%
+Fold 6 | Training Error: 17.1111% | Validation Error: 17%
+Fold 7 | Training Error: 17.3333% | Validation Error: 14%
+Fold 8 | Training Error: 17.3333% | Validation Error: 18%
+Fold 9 | Training Error: 16.7778% | Validation Error: 21%
+Fold 10 | Training Error: 17.2222% | Validation Error: 20%
+Average Training Error: 17.1667%
+Average Validation Error: 17.6%
+
+Evaluating Hidden Neurons = 32
+Fold 1 | Training Error: 16.3333% | Validation Error: 23%
+Fold 2 | Training Error: 16.5556% | Validation Error: 20%
+Fold 3 | Training Error: 16.8889% | Validation Error: 16%
+Fold 4 | Training Error: 17.8889% | Validation Error: 15%
+Fold 5 | Training Error: 17.6667% | Validation Error: 11%
+Fold 6 | Training Error: 17.3333% | Validation Error: 16%
+Fold 7 | Training Error: 17.4444% | Validation Error: 14%
+Fold 8 | Training Error: 17.3333% | Validation Error: 18%
+Fold 9 | Training Error: 16.3333% | Validation Error: 19%
+Fold 10 | Training Error: 17.2222% | Validation Error: 16%
+Average Training Error: 17.1%
+Average Validation Error: 16.8%
+
+Evaluating Hidden Neurons = 64
+Fold 1 | Training Error: 16.7778% | Validation Error: 26%
+Fold 2 | Training Error: 16.3333% | Validation Error: 20%
+Fold 3 | Training Error: 17% | Validation Error: 16%
+Fold 4 | Training Error: 17.4444% | Validation Error: 14%
+Fold 5 | Training Error: 17.8889% | Validation Error: 11%
+Fold 6 | Training Error: 17.3333% | Validation Error: 16%
+Fold 7 | Training Error: 17% | Validation Error: 15%
+Fold 8 | Training Error: 17.2222% | Validation Error: 18%
+Fold 9 | Training Error: 16.4444% | Validation Error: 20%
+Fold 10 | Training Error: 17% | Validation Error: 15%
+Average Training Error: 17.0444%
+Average Validation Error: 17.1%
+
+=== Optimal MLP Configuration ===
+Optimal Hidden Neurons: 4
+Learning Rate: 0.001
+Epochs: 500
+Average Training Error: 17.0667%
+Average Validation Error: 16.8%
+
+=== Final MLP Training ===
+Training Samples: 1000
+Testing Samples: 10000
+Final Training Error: 17.3%
+Final Testing Error: 17.8%
+Final Testing Accuracy: 82.2%
+
+=== Exporting MLP Results ===
+MLP results exported successfully.
+
+=== Final Classifier Comparison ===
+Model comparison exported successfully.
+Metric                        SVM            MLP            
+------------------------------------------------------------
+CV Training Error (%)         17.13          17.07          
+CV Validation Error (%)       17.20          16.80          
+Final Training Error (%)      17.00          17.30          
+Final Testing Error (%)       17.03          17.80          
+Final Testing Accuracy (%)    82.97          82.20          
+
+SVM achieved the lowest testing error.

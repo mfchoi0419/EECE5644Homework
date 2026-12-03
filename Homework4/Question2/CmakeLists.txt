@@ -1,0 +1,36 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(Question2 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+find_package(OpenCV REQUIRED)
+find_package(Eigen3 REQUIRED)
+
+add_executable(q2
+    src/main.cpp 
+    src/image_loader.cpp
+    src/gaussian.cpp 
+    src/gmm.cpp 
+    src/cross_validation.cpp
+    src/gmm_optimizer.cpp 
+    src/image_segmenter.cpp 
+)
+
+target_include_directories(q2 PRIVATE
+    include
+    ${OpenCV_INCLUDE_DIRS}
+)
+
+target_link_libraries(q2 PRIVATE
+    ${OpenCV_LIBS}
+    Eigen3::Eigen 
+)
+
+target_compile_options(q2 PRIVATE
+    -Wall -Wextra -O2
+)

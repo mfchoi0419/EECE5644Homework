@@ -1,0 +1,444 @@
+=== Original Image ===
+Image Rows: 481
+Image Columns: 321
+Color Channels: 3
+Total Pixels: 154401
+Feature Dimension: 5
+
+=== Resized Image ===
+Image Rows: 240
+Image Columns: 160
+Color Channels: 3
+Total Pixels: 38400
+Feature Dimension: 5
+
+=== Feature Extraction ===
+Total Feature Vectors: 38400
+Feature Dimension: 5
+
+First Five Feature Vectors:
+Pixel 0:         0         0  0.027668 0.0297872 0.0329218
+Pixel 1:          0 0.00628931   0.027668  0.0297872  0.0329218
+Pixel 2:         0 0.0125786  0.027668 0.0297872 0.0329218
+Pixel 3:         0 0.0188679  0.027668 0.0297872 0.0329218
+Pixel 4:         0 0.0251572  0.027668 0.0297872 0.0329218
+
+Feature extraction completed.
+
+=== Gaussian Distribution Test ===
+Mean Vector:
+0 0 0 0 0
+
+Covariance Matrix:
+1 0 0 0 0
+0 1 0 0 0
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 1
+
+Sample 1: 0 0 0 0 0
+Probability Density: 0.0101053
+Log Probability Density: -4.5947
+
+Sample 2: 1 1 1 1 1
+Probability Density: 0.000829496
+Log Probability Density: -7.09469
+
+=== Pixel Gaussian Test ===
+Pixel Mean Vector:
+     0.5      0.5 0.258774 0.220173 0.207614
+
+Pixel Covariance Matrix:
+   0.0840317 -1.35164e-19  0.000642951   0.00409147   0.00345908
+-1.35164e-19    0.0843826    0.0204619    0.0204018    0.0216108
+ 0.000642951    0.0204619    0.0826275    0.0713589    0.0667397
+  0.00409147    0.0204018    0.0713589    0.0663647    0.0639701
+  0.00345908    0.0216108    0.0667397    0.0639701    0.0629191
+
+First Five Pixel Log Densities:
+Pixel 0: 2.39429
+Pixel 1: 2.43067
+Pixel 2: 2.46651
+Pixel 3: 2.50182
+Pixel 4: 2.53659
+
+=== GMM Initialization ===
+Number of Components: 3
+
+Component 1:
+Weight: 0.333333
+Mean: 0.410042  0.72327 0.320158 0.221277 0.176955
+
+Component 2:
+Weight: 0.333333
+Mean: 0.0209205  0.383648 0.0316206 0.0425532 0.0411523
+
+Component 3:
+Weight: 0.333333
+Mean:  0.995816  0.503145  0.027668 0.0297872 0.0329218
+
+Total Mixture Weight: 1
+
+=== Initial GMM Evaluation ===
+Total Log-Likelihood: 99281.3
+Average Log-Likelihood: 2.58545
+
+=== First Five Pixel Predictions ===
+
+Pixel 0:
+Responsibilities:  0.0125938   0.986443 0.00096325
+Responsibility Sum: 1
+Predicted Component: 1
+
+Pixel 1:
+Responsibilities:   0.0129181    0.986113 0.000968962
+Responsibility Sum: 1
+Predicted Component: 1
+
+Pixel 2:
+Responsibilities: 0.0132507  0.985775 0.0009747
+Responsibility Sum: 1
+Predicted Component: 1
+
+Pixel 3:
+Responsibilities:   0.0135917    0.985428 0.000980463
+Responsibility Sum: 1
+Predicted Component: 1
+
+Pixel 4:
+Responsibilities:   0.0139413    0.985072 0.000986251
+Responsibility Sum: 1
+Predicted Component: 1
+
+=== GMM Training ===
+Initial Average Log-Likelihood: 2.58545
+Iteration 1 | Average Log-Likelihood: 3.94235 | Change: 1.3569
+Iteration 2 | Average Log-Likelihood: 4.47341 | Change: 0.531067
+Iteration 3 | Average Log-Likelihood: 4.90772 | Change: 0.434309
+Iteration 4 | Average Log-Likelihood: 5.10909 | Change: 0.201369
+Iteration 5 | Average Log-Likelihood: 5.36768 | Change: 0.258584
+Iteration 6 | Average Log-Likelihood: 5.6195 | Change: 0.251819
+Iteration 7 | Average Log-Likelihood: 5.91169 | Change: 0.292191
+Iteration 8 | Average Log-Likelihood: 6.20428 | Change: 0.292592
+Iteration 9 | Average Log-Likelihood: 6.47371 | Change: 0.26943
+Iteration 10 | Average Log-Likelihood: 6.61503 | Change: 0.141325
+Iteration 11 | Average Log-Likelihood: 6.63315 | Change: 0.0181176
+Iteration 12 | Average Log-Likelihood: 6.6359 | Change: 0.0027506
+Iteration 13 | Average Log-Likelihood: 6.6373 | Change: 0.00139645
+Iteration 14 | Average Log-Likelihood: 6.63831 | Change: 0.00100685
+Iteration 15 | Average Log-Likelihood: 6.63908 | Change: 0.000778409
+Iteration 16 | Average Log-Likelihood: 6.63969 | Change: 0.0006111
+Iteration 17 | Average Log-Likelihood: 6.64018 | Change: 0.000482377
+Iteration 18 | Average Log-Likelihood: 6.64056 | Change: 0.0003819
+Iteration 19 | Average Log-Likelihood: 6.64086 | Change: 0.000302879
+Iteration 20 | Average Log-Likelihood: 6.6411 | Change: 0.000240448
+Iteration 21 | Average Log-Likelihood: 6.64129 | Change: 0.000190995
+Iteration 22 | Average Log-Likelihood: 6.64144 | Change: 0.00015177
+Iteration 23 | Average Log-Likelihood: 6.64157 | Change: 0.000120638
+Iteration 24 | Average Log-Likelihood: 6.64166 | Change: 9.5921e-05
+EM converged after 24 iterations.
+
+=== Trained GMM Summary ===
+Number of Components: 3
+
+Component 1:
+Weight: 0.371026
+Mean: 0.582449 0.541924 0.516744 0.414964 0.371857
+
+Component 2:
+Weight: 0.200492
+Mean: 0.228536 0.648911 0.267775 0.257459 0.274763
+
+Component 3:
+Weight: 0.428482
+Mean:  0.555628   0.39402 0.0311852 0.0340548 0.0339762
+
+Total Mixture Weight: 1
+
+=== Training Results ===
+Iterations: 24
+Converged: Yes
+Final Total Log-Likelihood: 255040
+Final Average Log-Likelihood: 6.64166
+Initial Average Log-Likelihood: 2.58545
+Log-Likelihood Improvement: 4.05621
+
+Pixel 0:
+Responsibilities: 3.07676e-11 2.73068e-05    0.999973
+Responsibility Sum: 1
+Predicted Component: 2
+
+Pixel 1:
+Responsibilities: 3.32171e-11 2.95894e-05     0.99997
+Responsibility Sum: 1
+Predicted Component: 2
+
+Pixel 2:
+Responsibilities: 3.58365e-11  3.2037e-05    0.999968
+Responsibility Sum: 1
+Predicted Component: 2
+
+Pixel 3:
+Responsibilities: 3.86351e-11  3.4659e-05    0.999965
+Responsibility Sum: 1
+Predicted Component: 2
+
+Pixel 4:
+Responsibilities:  4.1623e-11 3.74655e-05    0.999963
+Responsibility Sum: 1
+Predicted Component: 2
+
+=== Component Pixel Counts ===
+Component 1: 14191 pixels (36.9557%)
+Component 2: 7713 pixels (20.0859%)
+Component 3: 16496 pixels (42.9583%)
+Total Assigned Pixels: 38400
+
+Convergence history exported.
+
+=== 10-Fold Cross-Validation ===
+Fold 1 | Training: 34560 | Validation: 3840
+Fold 2 | Training: 34560 | Validation: 3840
+Fold 3 | Training: 34560 | Validation: 3840
+Fold 4 | Training: 34560 | Validation: 3840
+Fold 5 | Training: 34560 | Validation: 3840
+Fold 6 | Training: 34560 | Validation: 3840
+Fold 7 | Training: 34560 | Validation: 3840
+Fold 8 | Training: 34560 | Validation: 3840
+Fold 9 | Training: 34560 | Validation: 3840
+Fold 10 | Training: 34560 | Validation: 3840
+
+Number of Folds: 10
+Total Training Samples Across Folds: 345600
+Total Validation Samples Across Folds: 38400
+Original Dataset Size: 38400
+Cross-Validation Size Check: PASS
+
+=== Single-Fold GMM Test ===
+Initial Average Log-Likelihood: 1.61274
+Iteration 1 | Average Log-Likelihood: 4.1389 | Change: 2.52616
+Iteration 2 | Average Log-Likelihood: 4.68603 | Change: 0.547128
+Iteration 3 | Average Log-Likelihood: 5.30924 | Change: 0.623208
+Iteration 4 | Average Log-Likelihood: 5.60868 | Change: 0.299441
+Iteration 5 | Average Log-Likelihood: 5.91095 | Change: 0.302273
+Iteration 6 | Average Log-Likelihood: 6.173 | Change: 0.262051
+Iteration 7 | Average Log-Likelihood: 6.41008 | Change: 0.237082
+Iteration 8 | Average Log-Likelihood: 6.58866 | Change: 0.178578
+Iteration 9 | Average Log-Likelihood: 6.62411 | Change: 0.0354467
+Iteration 10 | Average Log-Likelihood: 6.62702 | Change: 0.00291735
+Iteration 11 | Average Log-Likelihood: 6.62809 | Change: 0.00107122
+Iteration 12 | Average Log-Likelihood: 6.62885 | Change: 0.00075562
+Iteration 13 | Average Log-Likelihood: 6.62945 | Change: 0.000596268
+Iteration 14 | Average Log-Likelihood: 6.62992 | Change: 0.000476948
+Iteration 15 | Average Log-Likelihood: 6.6303 | Change: 0.000380633
+Iteration 16 | Average Log-Likelihood: 6.63061 | Change: 0.0003026
+Iteration 17 | Average Log-Likelihood: 6.63085 | Change: 0.000239806
+Iteration 18 | Average Log-Likelihood: 6.63104 | Change: 0.000189605
+Iteration 19 | Average Log-Likelihood: 6.63119 | Change: 0.000149671
+Iteration 20 | Average Log-Likelihood: 6.6313 | Change: 0.000118018
+Iteration 21 | Average Log-Likelihood: 6.6314 | Change: 9.29934e-05
+EM converged after 21 iterations.
+
+=== Fold 1 Results ===
+Number of Components: 3
+Training Samples: 34560
+Validation Samples: 3840
+Average Training Log-Likelihood: 6.6314
+Average Validation Log-Likelihood: 6.73954
+Iterations: 21
+Converged: Yes
+
+=== GMM Model Order Optimization ===
+
+=== Testing K = 1 ===
+Fold 1 | Training LL: 3.17864 | Validation LL: 3.18537 | Iterations: 2 | Converged: Yes
+Fold 2 | Training LL: 3.18626 | Validation LL: 3.11709 | Iterations: 2 | Converged: Yes
+Fold 3 | Training LL: 3.1796 | Validation LL: 3.17687 | Iterations: 2 | Converged: Yes
+Fold 4 | Training LL: 3.17656 | Validation LL: 3.20428 | Iterations: 2 | Converged: Yes
+Fold 5 | Training LL: 3.17335 | Validation LL: 3.2327 | Iterations: 2 | Converged: Yes
+Fold 6 | Training LL: 3.18136 | Validation LL: 3.16108 | Iterations: 2 | Converged: Yes
+Fold 7 | Training LL: 3.1822 | Validation LL: 3.1536 | Iterations: 2 | Converged: Yes
+Fold 8 | Training LL: 3.17501 | Validation LL: 3.21762 | Iterations: 2 | Converged: Yes
+Fold 9 | Training LL: 3.1827 | Validation LL: 3.14903 | Iterations: 2 | Converged: Yes
+Fold 10 | Training LL: 3.17817 | Validation LL: 3.18978 | Iterations: 2 | Converged: Yes
+
+Average Training Log-Likelihood: 3.17938
+Average Validation Log-Likelihood: 3.17874
+Average Iterations: 2
+Converged Folds: 10/10
+
+=== Testing K = 2 ===
+Fold 1 | Training LL: 6.12319 | Validation LL: 6.25367 | Iterations: 38 | Converged: Yes
+Fold 2 | Training LL: 6.14035 | Validation LL: 6.09838 | Iterations: 30 | Converged: Yes
+Fold 3 | Training LL: 6.14207 | Validation LL: 6.08697 | Iterations: 30 | Converged: Yes
+Fold 4 | Training LL: 6.14549 | Validation LL: 6.05478 | Iterations: 29 | Converged: Yes
+Fold 5 | Training LL: 6.12286 | Validation LL: 6.25463 | Iterations: 31 | Converged: Yes
+Fold 6 | Training LL: 6.13186 | Validation LL: 6.17538 | Iterations: 45 | Converged: Yes
+Fold 7 | Training LL: 6.14124 | Validation LL: 6.08986 | Iterations: 43 | Converged: Yes
+Fold 8 | Training LL: 6.13268 | Validation LL: 6.16678 | Iterations: 45 | Converged: Yes
+Fold 9 | Training LL: 6.14395 | Validation LL: 6.06685 | Iterations: 44 | Converged: Yes
+Fold 10 | Training LL: 6.13989 | Validation LL: 6.10236 | Iterations: 44 | Converged: Yes
+
+Average Training Log-Likelihood: 6.13636
+Average Validation Log-Likelihood: 6.13496
+Average Iterations: 37.9
+Converged Folds: 10/10
+
+=== Testing K = 3 ===
+Fold 1 | Training LL: 6.6314 | Validation LL: 6.73954 | Iterations: 21 | Converged: Yes
+Fold 2 | Training LL: 6.81445 | Validation LL: 6.80621 | Iterations: 36 | Converged: Yes
+Fold 3 | Training LL: 6.82094 | Validation LL: 6.75957 | Iterations: 34 | Converged: Yes
+Fold 4 | Training LL: 6.82537 | Validation LL: 6.72162 | Iterations: 51 | Converged: Yes
+Fold 5 | Training LL: 6.80507 | Validation LL: 6.90198 | Iterations: 51 | Converged: Yes
+Fold 6 | Training LL: 6.81139 | Validation LL: 6.84613 | Iterations: 50 | Converged: Yes
+Fold 7 | Training LL: 6.81703 | Validation LL: 6.77734 | Iterations: 50 | Converged: Yes
+Fold 8 | Training LL: 6.8098 | Validation LL: 6.84842 | Iterations: 49 | Converged: Yes
+Fold 9 | Training LL: 6.81948 | Validation LL: 6.76554 | Iterations: 49 | Converged: Yes
+Fold 10 | Training LL: 6.81688 | Validation LL: 6.78116 | Iterations: 50 | Converged: Yes
+
+Average Training Log-Likelihood: 6.79718
+Average Validation Log-Likelihood: 6.79475
+Average Iterations: 44.1
+Converged Folds: 10/10
+
+=== Testing K = 4 ===
+Fold 1 | Training LL: 7.03428 | Validation LL: 7.14031 | Iterations: 28 | Converged: Yes
+Fold 2 | Training LL: 7.30791 | Validation LL: 7.32662 | Iterations: 29 | Converged: Yes
+Fold 3 | Training LL: 6.89546 | Validation LL: 6.84324 | Iterations: 15 | Converged: Yes
+Fold 4 | Training LL: 7.15879 | Validation LL: 7.03759 | Iterations: 38 | Converged: Yes
+Fold 5 | Training LL: 7.13629 | Validation LL: 7.23947 | Iterations: 38 | Converged: Yes
+Fold 6 | Training LL: 6.87586 | Validation LL: 6.91512 | Iterations: 33 | Converged: Yes
+Fold 7 | Training LL: 6.88261 | Validation LL: 6.84038 | Iterations: 32 | Converged: Yes
+Fold 8 | Training LL: 6.87467 | Validation LL: 6.91351 | Iterations: 32 | Converged: Yes
+Fold 9 | Training LL: 6.88266 | Validation LL: 6.84463 | Iterations: 31 | Converged: Yes
+Fold 10 | Training LL: 6.88298 | Validation LL: 6.83603 | Iterations: 32 | Converged: Yes
+
+Average Training Log-Likelihood: 6.99315
+Average Validation Log-Likelihood: 6.99369
+Average Iterations: 30.8
+Converged Folds: 10/10
+
+=== Testing K = 5 ===
+Fold 1 | Training LL: 7.59671 | Validation LL: 7.69778 | Iterations: 34 | Converged: Yes
+Fold 2 | Training LL: 7.39137 | Validation LL: 7.39531 | Iterations: 46 | Converged: Yes
+Fold 3 | Training LL: 7.61092 | Validation LL: 7.56112 | Iterations: 33 | Converged: Yes
+Fold 4 | Training LL: 7.6199 | Validation LL: 7.48546 | Iterations: 34 | Converged: Yes
+Fold 5 | Training LL: 7.59597 | Validation LL: 7.69781 | Iterations: 33 | Converged: Yes
+Fold 6 | Training LL: 7.4262 | Validation LL: 7.44476 | Iterations: 81 | Converged: Yes
+Fold 7 | Training LL: 7.43477 | Validation LL: 7.37819 | Iterations: 83 | Converged: Yes
+Fold 8 | Training LL: 7.42455 | Validation LL: 7.45018 | Iterations: 75 | Converged: Yes
+Fold 9 | Training LL: 7.42928 | Validation LL: 7.41245 | Iterations: 82 | Converged: Yes
+Fold 10 | Training LL: 7.43173 | Validation LL: 7.39763 | Iterations: 84 | Converged: Yes
+
+Average Training Log-Likelihood: 7.49614
+Average Validation Log-Likelihood: 7.49207
+Average Iterations: 58.5
+Converged Folds: 10/10
+
+=== Testing K = 6 ===
+Fold 1 | Training LL: 7.74641 | Validation LL: 7.84552 | Iterations: 67 | Converged: Yes
+Fold 2 | Training LL: 7.72513 | Validation LL: 7.76607 | Iterations: 35 | Converged: Yes
+Fold 3 | Training LL: 7.63375 | Validation LL: 7.54056 | Iterations: 67 | Converged: Yes
+Fold 4 | Training LL: 7.67127 | Validation LL: 7.53257 | Iterations: 45 | Converged: Yes
+Fold 5 | Training LL: 7.50722 | Validation LL: 7.59571 | Iterations: 66 | Converged: Yes
+Fold 6 | Training LL: 7.75357 | Validation LL: 7.77606 | Iterations: 42 | Converged: Yes
+Fold 7 | Training LL: 7.66765 | Validation LL: 7.60142 | Iterations: 33 | Converged: Yes
+Fold 8 | Training LL: 7.6563 | Validation LL: 7.70034 | Iterations: 30 | Converged: Yes
+Fold 9 | Training LL: 7.66419 | Validation LL: 7.62779 | Iterations: 33 | Converged: Yes
+Fold 10 | Training LL: 7.66483 | Validation LL: 7.6208 | Iterations: 35 | Converged: Yes
+
+Average Training Log-Likelihood: 7.66903
+Average Validation Log-Likelihood: 7.66068
+Average Iterations: 45.3
+Converged Folds: 10/10
+
+=== Testing K = 7 ===
+Fold 1 | Training LL: 7.83166 | Validation LL: 7.91887 | Iterations: 49 | Converged: Yes
+Fold 2 | Training LL: 7.79397 | Validation LL: 7.82014 | Iterations: 26 | Converged: Yes
+Fold 3 | Training LL: 7.89335 | Validation LL: 7.84456 | Iterations: 47 | Converged: Yes
+Fold 4 | Training LL: 7.77537 | Validation LL: 7.63896 | Iterations: 35 | Converged: Yes
+Fold 5 | Training LL: 7.75784 | Validation LL: 7.85783 | Iterations: 31 | Converged: Yes
+Fold 6 | Training LL: 8.1017 | Validation LL: 8.12987 | Iterations: 45 | Converged: Yes
+Fold 7 | Training LL: 7.70707 | Validation LL: 7.6358 | Iterations: 48 | Converged: Yes
+Fold 8 | Training LL: 7.70642 | Validation LL: 7.75363 | Iterations: 45 | Converged: Yes
+Fold 9 | Training LL: 7.73924 | Validation LL: 7.68879 | Iterations: 49 | Converged: Yes
+Fold 10 | Training LL: 7.759 | Validation LL: 7.71821 | Iterations: 86 | Converged: Yes
+
+Average Training Log-Likelihood: 7.80656
+Average Validation Log-Likelihood: 7.80066
+Average Iterations: 46.1
+Converged Folds: 10/10
+
+=== Testing K = 8 ===
+Fold 1 | Training LL: 7.95611 | Validation LL: 8.06555 | Iterations: 82 | Converged: Yes
+Fold 2 | Training LL: 7.90077 | Validation LL: 7.92556 | Iterations: 26 | Converged: Yes
+Fold 3 | Training LL: 8.22209 | Validation LL: 8.18404 | Iterations: 100 | Converged: No
+Fold 4 | Training LL: 8.10896 | Validation LL: 7.96846 | Iterations: 36 | Converged: Yes
+Fold 5 | Training LL: 8.08333 | Validation LL: 8.19297 | Iterations: 32 | Converged: Yes
+Fold 6 | Training LL: 8.14436 | Validation LL: 8.1797 | Iterations: 33 | Converged: Yes
+Fold 7 | Training LL: 8.06623 | Validation LL: 7.98898 | Iterations: 53 | Converged: Yes
+Fold 8 | Training LL: 8.05529 | Validation LL: 8.07709 | Iterations: 51 | Converged: Yes
+Fold 9 | Training LL: 8.06103 | Validation LL: 8.03451 | Iterations: 54 | Converged: Yes
+Fold 10 | Training LL: 8.06243 | Validation LL: 8.02119 | Iterations: 55 | Converged: Yes
+
+Average Training Log-Likelihood: 8.06606
+Average Validation Log-Likelihood: 8.0638
+Average Iterations: 52.2
+Converged Folds: 9/10
+
+=== Testing K = 9 ===
+Fold 1 | Training LL: 7.98289 | Validation LL: 8.08869 | Iterations: 43 | Converged: Yes
+Fold 2 | Training LL: 8.03208 | Validation LL: 8.07603 | Iterations: 45 | Converged: Yes
+Fold 3 | Training LL: 8.32566 | Validation LL: 8.28354 | Iterations: 71 | Converged: Yes
+Fold 4 | Training LL: 8.2717 | Validation LL: 8.12812 | Iterations: 47 | Converged: Yes
+Fold 5 | Training LL: 8.19271 | Validation LL: 8.29641 | Iterations: 28 | Converged: Yes
+Fold 6 | Training LL: 8.23573 | Validation LL: 8.27887 | Iterations: 35 | Converged: Yes
+Fold 7 | Training LL: 8.16604 | Validation LL: 8.08767 | Iterations: 54 | Converged: Yes
+Fold 8 | Training LL: 8.15452 | Validation LL: 8.17795 | Iterations: 56 | Converged: Yes
+Fold 9 | Training LL: 8.16072 | Validation LL: 8.12717 | Iterations: 47 | Converged: Yes
+Fold 10 | Training LL: 8.28293 | Validation LL: 8.23197 | Iterations: 67 | Converged: Yes
+
+Average Training Log-Likelihood: 8.1805
+Average Validation Log-Likelihood: 8.17764
+Average Iterations: 49.3
+Converged Folds: 10/10
+
+=== Testing K = 10 ===
+Fold 1 | Training LL: 8.226 | Validation LL: 8.33661 | Iterations: 85 | Converged: Yes
+Fold 2 | Training LL: 8.21838 | Validation LL: 8.26138 | Iterations: 26 | Converged: Yes
+Fold 3 | Training LL: 8.35093 | Validation LL: 8.29849 | Iterations: 35 | Converged: Yes
+Fold 4 | Training LL: 8.32009 | Validation LL: 8.18917 | Iterations: 40 | Converged: Yes
+Fold 5 | Training LL: 8.29766 | Validation LL: 8.40046 | Iterations: 43 | Converged: Yes
+Fold 6 | Training LL: 8.33398 | Validation LL: 8.36465 | Iterations: 37 | Converged: Yes
+Fold 7 | Training LL: 8.2459 | Validation LL: 8.1534 | Iterations: 43 | Converged: Yes
+Fold 8 | Training LL: 8.21317 | Validation LL: 8.24361 | Iterations: 46 | Converged: Yes
+Fold 9 | Training LL: 8.2178 | Validation LL: 8.18905 | Iterations: 42 | Converged: Yes
+Fold 10 | Training LL: 8.39184 | Validation LL: 8.35674 | Iterations: 65 | Converged: Yes
+
+Average Training Log-Likelihood: 8.28157
+Average Validation Log-Likelihood: 8.27935
+Average Iterations: 46.2
+Converged Folds: 10/10
+
+=== Model Order Comparison ===
+Components  Training LL       Validation LL     Avg Iterations    Converged   
+------------------
+1           3.179385          3.178741          2.000000          10/10
+2           6.136359          6.134965          37.900000         10/10
+3           6.797179          6.794750          44.100000         10/10
+4           6.993152          6.993689          30.800000         10/10
+5           7.496141          7.492069          58.500000         10/10
+6           7.669030          7.660684          45.300000         10/10
+7           7.806562          7.800664          46.100000         10/10
+8           8.066060          8.063804          52.200000         9/10
+9           8.180499          8.177641          49.300000         10/10
+10          8.281575          8.279354          46.200000         10/10 <--- BEST
+
+=== Optimal GMM Configuration ===
+Optimal Number of Components: 10
+Average Training Log-Likelihood: 8.281575
+Average Validation Log-Likelihood: 8.279354
+Average EM Iterations: 46.200000
+Converged Folds: 10/10
+
+Cross-Validation results exported.
